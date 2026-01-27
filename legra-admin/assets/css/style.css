@@ -1,0 +1,680 @@
+/* Warehouse Admin Dashboard Theme - Light Mode */
+:root {
+    --primary-color: #39FF14; /* Neon green */
+    --secondary-color: #666666;
+    --success-color: #39FF14;
+    --info-color: #FF6B35; /* Orange instead of blue */
+    --warning-color: #FFC107; /* Amber */
+    --danger-color: #E53935; /* Red */
+    --light-color: #FFFFFF;
+    --dark-color: #000000;
+    --background-color: #F8F9FC;
+    --card-color: #FFFFFF;
+    --border-color: rgba(0, 0, 0, 0.08);
+    --text-primary: #1A1A1A;
+    --text-secondary: rgba(26, 26, 26, 0.7);
+    --text-muted: rgba(26, 26, 26, 0.5);
+    --hover-color: rgba(57, 255, 20, 0.08);
+    --shadow-color: rgba(0, 0, 0, 0.05);
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidebar - Light Theme */
+.sidebar {
+    background-color: var(--card-color);
+    box-shadow: 2px 0 20px var(--shadow-color);
+    z-index: 100;
+    border-right: 1px solid var(--border-color);
+}
+
+.sidebar .nav-link {
+    color: var(--text-secondary);
+    padding: 14px 20px;
+    margin: 4px 12px;
+    border-left: 3px solid transparent;
+    transition: all 0.3s;
+    border-radius: 0 12px 12px 0;
+    font-weight: 500;
+}
+
+.sidebar .nav-link:hover {
+    color: var(--primary-color);
+    background-color: var(--hover-color);
+    border-left: 3px solid var(--primary-color);
+    transform: translateX(4px);
+}
+
+.sidebar .nav-link.active {
+    color: var(--primary-color);
+    background-color: var(--hover-color);
+    border-left: 3px solid var(--primary-color);
+    font-weight: 600;
+}
+
+.sidebar .nav-link i {
+    margin-right: 12px;
+    width: 20px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 18px;
+}
+
+.sidebar .nav-link:hover i,
+.sidebar .nav-link.active i {
+    color: var(--primary-color);
+}
+
+/* Cards - Modern White */
+.card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    box-shadow: 0 6px 24px var(--shadow-color);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+    transform: translateY(-4px);
+    border-color: rgba(57, 255, 20, 0.3);
+}
+
+.card-header {
+    background-color: transparent;
+    border-bottom: 1px solid var(--border-color);
+    border-radius: 20px 20px 0 0 !important;
+    padding: 20px 24px;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+/* Small Action Cards */
+.small-card {
+    padding: 24px;
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    height: 100%;
+}
+
+.small-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(57, 255, 20, 0.12);
+}
+
+.small-card-icon {
+    padding: 16px;
+    background-color: rgba(57, 255, 20, 0.12);
+    border-radius: 14px;
+    border: 1px solid rgba(57, 255, 20, 0.25);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: all 0.3s;
+}
+
+.small-card:hover .small-card-icon {
+    background-color: rgba(57, 255, 20, 0.2);
+    transform: scale(1.05);
+}
+
+.small-card-icon i {
+    color: var(--primary-color);
+    font-size: 28px;
+}
+
+.small-card-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Large Action Card */
+.large-card {
+    padding: 28px;
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 22px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.large-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(57, 255, 20, 0.15);
+}
+
+.large-card-icon {
+    padding: 20px;
+    background-color: rgba(57, 255, 20, 0.12);
+    border-radius: 16px;
+    border: 1px solid rgba(57, 255, 20, 0.25);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.large-card:hover .large-card-icon {
+    background-color: rgba(57, 255, 20, 0.2);
+    transform: scale(1.05);
+}
+
+.large-card-icon i {
+    color: var(--primary-color);
+    font-size: 32px;
+}
+
+/* Stat Chips */
+.stat-chip {
+    padding: 14px 20px;
+    background-color: rgba(57, 255, 20, 0.12);
+    border-radius: 20px;
+    border: 1px solid rgba(57, 255, 20, 0.25);
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--primary-color);
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    min-width: 140px;
+}
+
+.stat-chip:hover {
+    background-color: rgba(57, 255, 20, 0.2);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(57, 255, 20, 0.15);
+    border-color: rgba(57, 255, 20, 0.4);
+}
+
+.stat-chip i {
+    font-size: 22px;
+    transition: transform 0.3s;
+}
+
+.stat-chip:hover i {
+    transform: scale(1.1);
+}
+
+.stat-chip-value {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+}
+
+.stat-chip-label {
+    font-size: 13px;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+/* Capacity Card */
+.capacity-card {
+    background: linear-gradient(135deg, #39FF14 0%, #2EDB0A 100%);
+    border-radius: 28px;
+    padding: 32px 28px;
+    color: #000000;
+    box-shadow: 0 20px 60px rgba(57, 255, 20, 0.25);
+    margin: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.capacity-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.15) 50%, transparent 70%);
+    animation: shimmer 3s infinite;
+    pointer-events: none;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.capacity-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.capacity-card-header i {
+    font-size: 36px;
+    color: #000000;
+}
+
+.capacity-card-header h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+}
+
+/* Progress Bar */
+.progress-container {
+    margin: 20px 0;
+}
+
+.progress {
+    background-color: rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    height: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #000000, #333333);
+    border-radius: 12px;
+    transition: width 1s ease-in-out;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.progress-label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.8);
+    font-weight: 500;
+}
+
+.progress-value {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.progress-percentage {
+    text-align: right;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #000000;
+    margin-top: 8px;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #39FF14 0%, #2EDB0A 100%);
+    border: none;
+    color: #000000;
+    border-radius: 30px;
+    padding: 16px 40px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 24px rgba(57, 255, 20, 0.25);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #2EDB0A 0%, #25B008 100%);
+    color: #000000;
+    transform: translateY(-3px);
+    box-shadow: 0 16px 36px rgba(57, 255, 20, 0.35);
+}
+
+.btn-primary:active {
+    transform: translateY(-1px);
+}
+
+.btn-primary i {
+    font-size: 20px;
+}
+
+.btn-outline-primary {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 30px;
+    padding: 14px 36px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    color: #000000;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(57, 255, 20, 0.25);
+}
+
+/* Tables */
+.table {
+    font-size: 0.9rem;
+    background-color: var(--card-color);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+.table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    background-color: rgba(57, 255, 20, 0.08);
+    color: var(--text-primary);
+    padding: 18px;
+    border-bottom: 2px solid rgba(57, 255, 20, 0.3);
+}
+
+.table td {
+    padding: 18px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.table tr:hover td {
+    background-color: var(--hover-color);
+}
+
+/* Form controls */
+.form-control {
+    background-color: var(--card-color);
+    border: 2px solid var(--border-color);
+    border-radius: 14px;
+    color: var(--text-primary);
+    padding: 14px 18px;
+    transition: all 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(57, 255, 20, 0.2);
+    background-color: var(--card-color);
+    color: var(--text-primary);
+}
+
+/* Badges */
+.badge {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.badge-primary {
+    background-color: rgba(57, 255, 20, 0.15);
+    color: var(--primary-color);
+    border: 1px solid rgba(57, 255, 20, 0.3);
+}
+
+.badge-orange {
+    background-color: rgba(255, 107, 53, 0.15);
+    color: #FF6B35;
+    border: 1px solid rgba(255, 107, 53, 0.3);
+}
+
+.badge-amber {
+    background-color: rgba(255, 193, 7, 0.15);
+    color: #FFC107;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.badge-purple {
+    background-color: rgba(156, 39, 176, 0.15);
+    color: #9C27B0;
+    border: 1px solid rgba(156, 39, 176, 0.3);
+}
+
+/* Main content */
+main {
+    padding: 24px;
+    background-color: var(--background-color);
+    min-height: calc(100vh - 120px);
+}
+
+/* App Bar */
+.app-bar {
+    background-color: var(--card-color);
+    box-shadow: 0 4px 20px var(--shadow-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 16px 24px;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    background-color: var(--card-color);
+    border-top: 2px solid var(--border-color);
+    border-radius: 28px 28px 0 0;
+    padding: 12px 0;
+    box-shadow: 0 -4px 20px var(--shadow-color);
+}
+
+.bottom-nav-item {
+    color: var(--text-secondary);
+    transition: all 0.3s;
+    padding: 12px;
+    border-radius: 14px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+.bottom-nav-item:hover {
+    color: var(--primary-color);
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+.bottom-nav-item.active {
+    color: var(--primary-color);
+    background-color: var(--hover-color);
+    font-weight: 600;
+}
+
+.bottom-nav-item i {
+    font-size: 22px;
+    margin-bottom: 2px;
+}
+
+/* Typography */
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: var(--text-primary);
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.text-secondary {
+    color: var(--text-secondary) !important;
+}
+
+/* Grid Layout */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        height: auto;
+        margin-bottom: 20px;
+        border-radius: 16px;
+        margin: 16px;
+    }
+    
+    main {
+        margin-left: 0;
+        padding: 16px;
+    }
+    
+    .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .capacity-card {
+        margin: 16px;
+        border-radius: 24px;
+        padding: 24px;
+    }
+    
+    .card, .small-card, .large-card {
+        border-radius: 18px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.6rem;
+    }
+}
+
+/* Animation */
+.fade-in {
+    animation: fadeIn 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(30px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background-color);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #39FF14, #2EDB0A);
+    border-radius: 5px;
+    border: 2px solid var(--background-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #2EDB0A, #25B008);
+}
+
+/* Utility Classes */
+.shadow-green {
+    box-shadow: 0 8px 32px rgba(57, 255, 20, 0.15);
+}
+
+.border-green {
+    border-color: var(--primary-color) !important;
+}
+
+.text-green {
+    color: var(--primary-color) !important;
+}
+
+.bg-hover-green:hover {
+    background-color: var(--hover-color) !important;
+}
+
+/* Icon Colors */
+.icon-green {
+    color: var(--primary-color);
+}
+
+.icon-orange {
+    color: #FF6B35;
+}
+
+.icon-amber {
+    color: #FFC107;
+}
+
+.icon-purple {
+    color: #9C27B0;
+}
+
+/* Loading Animation */
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}
+
+.loading {
+    animation: pulse 1.5s infinite;
+}

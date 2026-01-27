@@ -1,0 +1,25 @@
+# Enable rewriting
+RewriteEngine On
+
+# Set base directory (adjust based on your URL)
+RewriteBase /legraweb/legra-admin/
+
+# Prevent directory listing
+Options -Indexes
+
+# Redirect to login if accessing root
+RewriteRule ^$ index.php [L]
+
+# Allow access to existing files and directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirect all other requests to index.php
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
